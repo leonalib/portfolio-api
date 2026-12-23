@@ -1,8 +1,8 @@
 # Assignment 2: Personal Portfolio Management System
 
-Name: YOUR NAME
+Name: Yerkinbek Aisha
 
-Group: YOUR GROUP
+Group: SE-2513
 
 ## Objective
 
